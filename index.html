@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Drum Machine</title>
+    <link rel='stylesheet' href='styles.css'>
+  </head>
+  <body>
+    <div id='drum-machine'>
+      <div id='display-container'>
+        <p id="display"></p>
+        <video id='video-display' src=''></video>
+      </div>
+      <div id='pad-bank'>
+        <button type="button" class="drum-pad" id="dio">
+          <img src="images/dio-stand.png" alt="">
+          <span>Q</span>
+          <audio class="clip" id="Q" src="stands/za-warudo-stand.mp3"></audio>
+        </button>
+        <button type="button" class="drum-pad" id="joseph">
+          <img src="images/joseph-stand.png" alt="">
+          <span>W</span>
+          <audio class="clip" id="W" src="stands/clackers.mp3"></audio>
+        </button>
+        <button type="button" class="drum-pad" id="rohan">
+          <img src="images/rohan-stand.png" alt="">
+          <span>E</span>
+          <audio class="clip" id="E" src="stands/heavens-door.mp3"></audio>
+        </button>
+        <button type="button" class="drum-pad" id="kira">
+          <img src="images/kira-stand.png" alt="">
+          <span>A</span>
+          <audio class="clip" id="A" src="stands/killer-queen-stand.mp3"></audio>
+        </button>
+        <button type="button" class="drum-pad" id="pucci">
+          <img src="images/pucci-stand.png" alt="">
+          <span>S</span>
+          <audio class="clip" id="S" src="stands/maiden-heaven-stand.mp3"></audio>
+        </button>
+        <button type="button" class="drum-pad" id="jotaro">
+          <img src="images/jotaro-stand.png" alt="">
+          <span>D</span>
+          <audio class="clip" id="D" src="stands/ora-ora-ora.mp3"></audio>
+        </button>
+        <button type="button" class="drum-pad" id="bucciarati">
+          <img src="images/bucciarati-stand.png" alt="">
+          <span>Z</span>
+          <audio class="clip" id="Z" src="stands/sticky-fingers.mp3"></audio>
+        </button>
+        <button type="button" class="drum-pad" id="diavolo">
+          <img src="images/diavolo-stand.png" alt="">
+          <span>X</span>
+          <audio class="clip" id="X" src="stands/king-crimson-stand.mp3"></audio>
+        </button>
+        <button type="button" class="drum-pad" id="okuyasu">
+          <img src="images/okuyasu-stand.png" alt="">
+          <span>C</span>
+          <audio class="clip" id="C" src="stands/za-hando-stand.mp3"></audio>
+        </button>
+      </div>
+      <div id='configs'>
+        <button id="toggle">Switch to users</button>
+      </div>
+
+    <script src='script.js'></script>
+  </body>
+</html>
