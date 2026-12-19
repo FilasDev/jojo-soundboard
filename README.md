@@ -5,7 +5,7 @@
 ![Project Preview](./preview.png)
 
 ## Overview
-Its a soundboard in which you can click button or press keys to play stand sound effects from Jojo. You can also hear one of the most iconic lines of each respective stand user by toggling the toggle button on the bottom. The sounds play simultaneously so they can get messy pretty easily.
+Its a soundboard in which you can click buttons or press keys to play stand sound effects from Jojo. You can also hear one of the most iconic lines of each respective stand user by toggling the toggle button on the bottom. The sounds play simultaneously so they can get messy pretty easily.
 Characters present: Dio, Joseph, Rohan, Kira, Pucci, Jotaro, Bucciarati, Diavolo, Okuyasu
 
 ## freeCodeCamp Modules Covered
